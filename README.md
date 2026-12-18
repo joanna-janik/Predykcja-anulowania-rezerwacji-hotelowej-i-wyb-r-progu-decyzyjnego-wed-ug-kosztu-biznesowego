@@ -44,15 +44,14 @@ W analizowanej wersji zbioru znajduje się **119 390 obserwacji i 32 kolumny**. 
 Projekt obejmuje następujące etapy:
 
 1. **Eksploracyjna analiza danych (EDA)** – analiza struktury zbioru, braków danych, duplikatów i nieprawidłowych wartości,  rozkładów, zależności i czynników związanych z anulowaniem rezerwacji.
-- TUTAJ obecnie znajduję się etap pracy
-Aktualny etap obejmuje audyt jakości danych i eksploracyjną analizę danych. Kolejnym etapem jest czyszczenie i przygotowanie zbioru do modelowania.
-
 2. **Czyszczenie i przygotowanie danych** – obsługa braków, duplikatów i wartości wymagających korekty oraz przygotowanie cech do modelowania.
 3. **Budowa modeli predykcyjnych** –
 4. **Ocena jakości modeli** – 
 5. **Analiza progu decyzyjnego** – 
 6. **Interpretacja wyników** –
-   
+
+**Aktualny etap** obejmuje audyt jakości danych i eksploracyjną analizę danych. Kolejnym etapem jest czyszczenie i przygotowanie zbioru do modelowania.
+
 Szczególną uwagę należy poświęć unikaniu wycieku informacji (*data leakage*), tak aby model wykorzystywał wyłącznie dane dostępne w momencie dokonywania rezerwacji.
 
 ### 5. Narzędzia i technologie
