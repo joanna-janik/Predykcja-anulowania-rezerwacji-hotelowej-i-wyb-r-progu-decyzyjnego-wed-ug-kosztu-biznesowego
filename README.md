@@ -1,18 +1,16 @@
-## Predykcja anulowania rezerwacji hotelowej i wybór progu decyzyjnego według kosztu biznesowego
+# Predykcja anulowania rezerwacji hotelowej i wybór progu decyzyjnego według kosztu biznesowego
 - Obrona pracy podyplomowej - kierunek Data Science
 ## Autor
 - Joanna Janik
 
 
-## 1. Opis projektu
+### 1. Opis projektu
 
 Celem projektu jest opracowanie modelu uczenia maszynowego służącego do **przewidywania prawdopodobieństwa anulowania rezerwacji hotelowej.**
 
-Projekt koncentruje się nie tylko na skuteczności predykcji, ale również na biznesowych konsekwencjach błędnych decyzji modelu. Istotnym elementem będzie dobór progu decyzyjnego uwzględniającego koszty związane z błędną klasyfikacją rezerwacji.
+Wyniki analizy będą mogły pomóc hotelom w lepszym zarządzaniu ryzykiem anulacji, planowaniu dostępności pokoi oraz podejmowaniu decyzji dotyczących obsługi rezerwacji.
 
-Wyniki analizy mogą pomóc hotelom w lepszym zarządzaniu ryzykiem anulacji, planowaniu dostępności pokoi oraz podejmowaniu decyzji dotyczących obsługi rezerwacji.
-
-## 2. Cel analizy
+### 2. Cel analizy
 
 Główne cele projektu:
 
@@ -27,7 +25,7 @@ Zmienną docelową jest `is_canceled`, gdzie:
 - `0` – rezerwacja nie została anulowana,
 - `1` – rezerwacja została anulowana.
 
-## 3. Zbiór danych
+### 3. Zbiór danych
 
 W projekcie wykorzystano zbiór **Hotel Booking Demand**, udostępniony w serwisie Kaggle.
 
@@ -39,9 +37,9 @@ Zbiór zawiera informacje o rezerwacjach dwóch rodzajów hoteli:
 
 Dane obejmują rezerwacje przypadające na okres od lipca 2015 r. do sierpnia 2017 r.
 
-W analizowanej wersji zbioru znajduje się 119 390 obserwacji i 32 kolumny. Dane zawierają między innymi informacje o terminie dokonania rezerwacji, długości pobytu, liczbie gości, rodzaju depozytu, kanale dystrybucji oraz specjalnych życzeniach klientów.
+W analizowanej wersji zbioru znajduje się **119 390 obserwacji i 32 kolumny**. Dane zawierają między innymi informacje o terminie dokonania rezerwacji, długości pobytu, liczbie gości, rodzaju depozytu, kanale dystrybucji oraz specjalnych życzeniach klientów.
 
-## 4. Zakres realizowanych prac
+### 4. Zakres realizowanych prac
 
 Projekt obejmuje następujące etapy:
 
@@ -57,7 +55,7 @@ Aktualny etap obejmuje audyt jakości danych i eksploracyjną analizę danych. K
    
 Szczególną uwagę należy poświęć unikaniu wycieku informacji (*data leakage*), tak aby model wykorzystywał wyłącznie dane dostępne w momencie dokonywania rezerwacji.
 
-## 5. Narzędzia i technologie
+### 5. Narzędzia i technologie
 
 W projekcie wykorzystywane są:
 
@@ -68,7 +66,7 @@ W projekcie wykorzystywane są:
 - Scikit-learn
 
 
-## 6. Źródła
+### 6. Źródło
 
 Antonio, N., de Almeida, A., Nunes, L. (2019). *Hotel booking demand datasets*. Data in Brief, 22, 41–49.
 
@@ -76,7 +74,7 @@ Antonio, N., de Almeida, A., Nunes, L. (2019). *Hotel booking demand datasets*. 
 
 Zbiór danych został udostępniony na Kaggle i opiera się na danych opisanych w powyższej publikacji.
 
-## 7. Status projektu
+### 7. Status projektu
 
 **Projekt w trakcie realizacji.**
 
